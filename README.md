@@ -80,7 +80,7 @@ sap-abap-zpurchase-info-crud/
 
 ## Project Progress
 
-- [x] ABAP report source code uploaded to GitHub.
+- [ ] ABAP report source code uploaded to GitHub.
 - [ ] Database table documentation.
 - [ ] Technical documentation.
 - [ ] Test cases and execution screenshots.
